@@ -1,4 +1,4 @@
-[[8.8.2 Arrays]]
+## 8.8.2 Arrays
 > :heavy_check_mark: Template declaration: **array<**_type_, _size_**>** _identifier_ <br>
 > :heavy_check_mark: Square declaration: _type_ _identifier_ **[**_size_**]** <br>
 > :heavy_check_mark: Support plain-data types (e.g., `int`, `bit`, `enum`, `string`, `struct`, nested array) <br>
@@ -17,7 +17,7 @@
 > :heavy_check_mark: function **list<**_type_**>** `to_list()` <br>
 > :heavy_check_mark: function **set<**_type_**>** `to_set()` <br>
 
-[[9.6 Primary expressions]]
+## 9.6 Primary expressions
 > :heavy_check_mark: 9.6.1 Bit-selects <br>
 > :x: 9.6.1 Part-selects <br>
 > :heavy_check_mark: 9.6.2 Selecting an element from a collection (indexing) <br>
