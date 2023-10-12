@@ -1,3 +1,6 @@
+## PSSv2.0/8.7 Structs
+> :x: Unsupport randomizable with `rand` keyword <br>
+
 ## PSSv2.0/8.8.2 Arrays
 > :heavy_check_mark: Support declaration formats: template, square <br>
 > :heavy_check_mark: Support plain-data types: `int`, `bit`, `enum`, `string`, `struct`, nested array <br>
