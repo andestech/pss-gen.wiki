@@ -1,23 +1,22 @@
-## 8.8.2 Arrays
-> :heavy_check_mark: Template declaration: **array<**_type_, _size_**>** _identifier_ <br>
-> :heavy_check_mark: Square declaration: _type_ _identifier_ **[**_size_**]** <br>
-> :heavy_check_mark: Support plain-data types (e.g., `int`, `bit`, `enum`, `string`, `struct`, nested array) <br>
-> :x: Support plain-data types (e.g., `bool`, `chandle`, `typedef`) <br>
-> :x: Support non-plain-data types (e.g., `action` handles, `component`, flow objects, resource objects) <br>
-> :x: Initialize each element to the default initial value of the element type <br>
-> :heavy_check_mark: Randomizable with `rand` keyword <br>
-> :heavy_check_mark: Index operator `[]` <br>
-> :heavy_check_mark: Assignment operator `=` <br>
-> :heavy_check_mark: Equality operator `==` <br>
-> :heavy_check_mark: Inequality operator `!=` <br>
-> :heavy_check_mark: Set membership operator `in` <br>
-> :heavy_check_mark: `foreach` statement <br>
-> :heavy_check_mark: function **int** `size()` <br>
-> :heavy_check_mark: function **int** `sum()` <br>
-> :heavy_check_mark: function **list<**_type_**>** `to_list()` <br>
-> :heavy_check_mark: function **set<**_type_**>** `to_set()` <br>
+## PSSv2.0/8.8.2 Arrays
+> :heavy_check_mark: Support declaration formats: template, square <br>
+> :heavy_check_mark: Support plain-data types: `int`, `bit`, `enum`, `string`, `struct`, nested array <br>
+> :x: Unsupport plain-data types: `bool`, `chandle`, `typedef` <br>
+> :x: Unsupport non-plain-data types: `action` handles, `component`, flow objects, resource objects <br>
+> :x: Unsupport initialize each element to the default initial value of the element type <br>
+> :heavy_check_mark: Support randomizable with `rand` keyword <br>
+> :heavy_check_mark: Support operators: `[]`, `=`, `==`, `!=`, `in`, `foreach` <br>
+> :heavy_check_mark: Support methods: `size()`, `sum()`, `to_list()`, `to_set()` <br>
 
-## 9.6 Primary expressions
-> :heavy_check_mark: 9.6.1 Bit-selects <br>
-> :x: 9.6.1 Part-selects <br>
-> :heavy_check_mark: 9.6.2 Selecting an element from a collection (indexing) <br>
+## PSSv2.0/8.8.3 Lists
+> :heavy_check_mark: Support plain-data types: `int`, `bit`, `string` <br>
+> :x: Unsupport plain-data types: `enum`, `struct` <br>
+> :x: Unsupport randomizable with `rand` keyword <br>
+> :heavy_check_mark: Support operators: `[]`, `=`, `==`, `!=`, `in`, `foreach` <br>
+> :heavy_check_mark: Support methods: `size()`, `clear()`, `delete()`, `insert()`, `pop_front()`, `push_front()`, `pop_back()`, `push_back()`, `to_set()` <br>
+> :x: Unsupport methods: `shuffle()` <br>
+
+## PSSv2.0/9.6 Primary expressions
+> :heavy_check_mark: Support `Bit-selects` <br>
+> :x: Unsupport `Part-selects` <br>
+> :heavy_check_mark: Support `indexing` <br>
